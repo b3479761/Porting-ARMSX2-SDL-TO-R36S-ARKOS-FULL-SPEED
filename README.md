@@ -1,0 +1,24 @@
+Latest release
+https://workupload.com/file/HJg8sn7NFzj
+just unpack into /roms/ports/ and let the magic happen.
+
+IMPOSSIBLE?! 1-Click PS2 Upgrade for Your $35 R36S (ArkOS Unleashed!)
+Watch a $35 budget handheld run hardware-accelerated PlayStation 2—zero Linux skills required.
+
+The Flex (Why This Is Crazy)
+* Before: Everyone said the RK3326 chip and outdated ArkOS drivers couldn't run modern PS2.
+* Now: Full Vulkan GPU acceleration unlocked on the Mali-G31 without touching or breaking your firmware.
+* Zero Terminal Hell: No command lines, no flashing custom images—just one click.
+
+3-Step "Just Works" Setup
+1. Paste 2 Links: Download the [GitHub](https://workupload.com/file/HJg8sn7NFzj) links for ARMSX2 (.tar.zst) and malisx2 (.tar.gz).
+2. Drag & Drop to SD2: Put the script in /ports/, your PS2 BIOS (scph39001.bin) in /bios/, and games in /ps2/.
+3. Click & Play: Connect Wi-Fi, run sh script armsx2-R36SROM1 in Ports, wait 2 minutes, and boot straight into PS2.
+
+Built-In Pro Controls
+* Instant Quit: Select + Start
+* Quick Menu: Select + X
+* Live Flex: Auto-enabled 200% scale FPS counter so you can see the frames fly.
+
+* screencaps and short videos:
+* 
