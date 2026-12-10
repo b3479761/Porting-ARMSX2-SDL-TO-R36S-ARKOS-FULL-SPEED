@@ -1,6 +1,6 @@
 Latest release
 https://workupload.com/file/HJg8sn7NFzj
-just unpack into /roms/ports/ and let the magic happen.
+just unpack into /roms/ports/ and let the magic unleash!
 
 IMPOSSIBLE?! 1-Click PS2 Upgrade for Your $35 R36S (ArkOS Unleashed!)
 Watch a $35 budget handheld run hardware-accelerated PlayStation 2—zero Linux skills required.
