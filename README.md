@@ -11,7 +11,7 @@ The Flex (Why This Is Crazy)
 * Zero Terminal Hell: No command lines, no flashing custom images—just one click.
 
 3-Step "Just Works" Setup
-1. Paste 2 Links: Download the [GitHub](https://workupload.com/file/HJg8sn7NFzj) links for ARMSX2 (.tar.zst) and malisx2 (.tar.gz).
+1. Paste 2 Links: Download the [GitHub](https://workupload.com/file/HJg8sn7NFzj) links for ARMSX2 and malisx2.
 2. Drag & Drop to SD2: Put the script in /ports/, your PS2 BIOS (scph39001.bin) in /bios/, and games in /ps2/.
 3. Click & Play: Connect Wi-Fi, run sh script armsx2-R36SROM1 in Ports, wait 2 minutes, and boot straight into PS2.
 
@@ -21,4 +21,4 @@ Built-In Pro Controls
 * Live Flex: Auto-enabled 200% scale FPS counter so you can see the frames fly.
 
 * screencaps and short videos:
-* 
+* ![description of image](/IMG_1961.jpeg)
