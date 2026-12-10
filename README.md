@@ -22,3 +22,7 @@ Built-In Pro Controls
 
 * screencaps and short videos:
 * ![description of image](/IMG_1961.jpeg)
+![description of image](/IMG_2205.jpeg)
+![description of image](/IMG_2206.jpeg)
+![description of image](/IMG_2207.jpeg)
+
