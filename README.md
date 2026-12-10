@@ -25,4 +25,7 @@ Built-In Pro Controls
 ![description of image](/IMG_2205.jpeg)
 ![description of image](/IMG_2206.jpeg)
 ![description of image](/IMG_2207.jpeg)
-
+![description of image](/IMG_2208.jpeg)
+![description of image](/IMG_2209.jpeg)
+![description of image](/IMG_2210.jpeg)
+![description of image](/IMG_1965.jpeg)
